@@ -1,0 +1,4 @@
+# Build output and preprocessed data: keep them out of GitHub's language stats and text diffs.
+app.js linguist-generated=true -diff
+data/*.json linguist-generated=true -diff
+*.webp binary

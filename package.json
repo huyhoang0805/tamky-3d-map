@@ -1,0 +1,13 @@
+{
+  "name": "tamky-3d-map",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A 3D map of the whole Tam Kỳ area (Quảng Nam, Vietnam) that runs in the browser with three.js.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
