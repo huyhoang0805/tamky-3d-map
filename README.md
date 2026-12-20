@@ -2,6 +2,8 @@
 
 A 3D map of the whole Tam Kỳ area in Quảng Nam, Vietnam, that runs in the browser: 87,282 buildings, 109,092 trees and 3,480 roads over 15 × 18 km, built from open map data and drawn with three.js. The interface is in Vietnamese.
 
+Open it: https://tamky-3d-map.vercel.app
+
 ![Tam Kỳ 3D on the Balanced preset: the city centre, the Bàn Thạch river and place labels](docs/preview.webp)
 
 ## What you can do
@@ -44,7 +46,7 @@ npm start
 
 Then open http://localhost:4173/. The page loads its data with `fetch`, so opening `index.html` straight from the disk does not work.
 
-Any static host can serve the folder as it is (Vercel, Netlify, Cloudflare Pages, GitHub Pages): no build step.
+Any static host can serve the folder as it is (Vercel, Netlify, Cloudflare Pages, GitHub Pages): no build step. The live site is deployed on Vercel from the `main` branch, so every push to `main` updates it.
 
 ## Repository layout
 
@@ -54,6 +56,7 @@ app.js            the application, a minified production build (three.js include
 data/             map data, textures and their licence
 scripts/serve.mjs dependency-free static server for local preview
 docs/preview.webp screenshot used above
+docs/og.jpg       1200 × 630 image shown when the link is shared
 ```
 
 `app.js` is the production build of the December 2026 version. Its readable source is not in this repository yet; it will go into `src/` together with its build script.
